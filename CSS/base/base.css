@@ -1,0 +1,53 @@
+/* for base and reset stylings */
+
+/* Reset styling*/
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+/* the html defaults like fontsize */
+html {
+  font-size: 62.5%; /* 1 rem is now 10px */
+}
+
+/* the body tag defauts */
+body {
+  line-height: 1.5;
+  min-height: 100vh; /* for this project a lot of our pages don't scroll */
+}
+
+/* helps image work easier*/
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* forms don't usually inhereit stuff so: */
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+/* remove animations for people who've turned them off */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
